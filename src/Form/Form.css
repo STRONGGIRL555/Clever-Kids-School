@@ -1,0 +1,85 @@
+.Form {
+  flex: 1;
+  overflow: hidden;
+}
+
+.Form form {
+  position: relative;
+  width: 100%;
+  background-color: #e7effc;
+  padding: 40px 20px 20px;
+}
+
+.Form .fields {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.Form .fields div {
+  position: relative;
+  margin: 10px 0px 15px;
+}
+
+@media (min-width: 770px) {
+  .Form .fields div {
+    width: calc(50% - 20px);
+  }
+}
+/* phone */
+@media (max-width: 770px) {
+  .Form .fields {
+    flex-direction: column;
+  }
+}
+.Form .fields .icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 10px;
+  color: var(--main-clr);
+}
+
+.Form input,
+textarea {
+  position: relative;
+  border: none;
+  border-bottom: 3px solid var(--main-clr);
+  padding: 15px;
+  caret-color: var(--main-clr);
+  display: block;
+  width: 100%;
+}
+
+.Form input:focus,
+.Form textarea:focus {
+  outline: none;
+}
+.Form input::placeholder,
+.Form textarea::placeholder {
+  opacity: 1;
+  transition: 0.4s;
+  text-transform: capitalize;
+}
+.Form input:focus::placeholder,
+.Form textarea:focus::placeholder {
+  opacity: 0;
+}
+
+.Form .msg {
+  position: relative;
+  margin: 10px 0px 20px;
+}
+
+.Form textarea {
+  padding: 30px;
+  resize: none;
+  min-height: 100px;
+}
+
+.Form .msg .icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: var(--main-clr);
+}

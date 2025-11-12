@@ -1,0 +1,66 @@
+.header1 {
+  display: flex;
+  justify-content: space-between;
+  min-height: 70px;
+  align-items: center;
+  padding: 0px 30px;
+  background-color: #fff;
+  position: relative;
+}
+
+.header1 .name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-transform: capitalize;
+}
+.header1 .name .sm-img {
+  width: 60px;
+}
+.header1 .name h1 {
+  color: var(--main-clr);
+  font-size: 28px;
+  font-weight: 700;
+}
+.header1 .contact {
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.header1 .contact a {
+  color: var(--main-clr);
+  font-weight: 900;
+  display: block;
+  font-size: 18px;
+}
+
+.header1 .contact button {
+  text-transform: capitalize;
+  background-color: var(--main-clr);
+  display: block;
+  color: #fff;
+  width: 120px;
+  padding: 5px 0px;
+  border-radius: 25px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 770px) {
+  .header1 {
+    flex-direction: column;
+    padding: 0px 0px 10px 0px;
+  }
+}
+
+@media (max-width: 430px) {
+  .header1 .name h1 {
+    font-size: 25px;
+    font-weight: 700;
+  }
+  .header1 .contact {
+    gap: 10px;
+  }
+}

@@ -1,0 +1,43 @@
+.Welcome {
+  padding-top: 140px;
+  padding-bottom: 140px;
+  background-image: url(/cta.jpg);
+  background-attachment: fixed;
+  position: relative;
+}
+
+.Welcome .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  position: relative;
+}
+
+.Welcome .head {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.Welcome .head h2 {
+  color: var(--main-clr);
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.Welcome .head p {
+  color: #fff;
+  line-height: 1.8;
+  text-shadow: 2px 1px 2px #00000067;
+  font-size: 23px;
+}
+@media (max-width: 500px) {
+  .Welcome .head h2 {
+    font-size: 26px;
+  }
+  .Welcome .head p {
+    font-size: 17px;
+  }
+}

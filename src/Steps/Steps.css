@@ -1,0 +1,32 @@
+.Steps .boxs {
+  display: flex;
+  gap: 20px;
+}
+
+@media (max-width: 770px) {
+  .Steps .boxs {
+    flex-direction: column;
+  }
+}
+.Steps {
+  display: flex;
+  margin: 60px 50px;
+  gap: 60px;
+  align-items: center;
+}
+@media (max-width: 400px) {
+  .Steps {
+    margin: 60px 20px;
+  }
+}
+@media (max-width: 1300px) {
+  .Steps {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .Steps {
+    flex-direction: column;
+  }
+}

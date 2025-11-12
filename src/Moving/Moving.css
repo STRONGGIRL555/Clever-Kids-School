@@ -1,0 +1,36 @@
+.MainMoving {
+  min-height: 100vh;
+  position: relative;
+}
+.MainMoving::before {
+  content: "";
+  background-color: black;
+  position: absolute;
+  opacity: 0.4;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+.MainMove {
+  min-height: 100vh !important;
+  background-size: cover;
+  background-position: center;
+}
+.MainMove img {
+  width: 100% !important;
+  /* height: 100%; */
+}
+/* To Save Bg */
+/* @media (max-width: 990px) {
+  .MainMoving {
+    transform: translateY(130px);
+  }
+}
+
+@media (max-width: 768px) {
+  .MainMoving {
+    transform: translateY(calc(112px + 60px));
+  }
+} */

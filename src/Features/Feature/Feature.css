@@ -1,0 +1,70 @@
+.Feature {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  padding: 66px 12px 30px;
+  position: relative;
+  z-index: 6;
+  transition: 0.7s;
+  top: 0px;
+
+  transition: all 2s linear ease-in-out;
+}
+
+.Feature h2 {
+  margin: 0;
+  text-transform: capitalize;
+  color: #fff;
+}
+.Feature p {
+  margin: 0;
+  color: #fff;
+}
+.Feature::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  background-color: #d4d4d482;
+  width: 0px;
+  height: 0px;
+  transition: 0.2s;
+  z-index: -1;
+}
+
+.Feature:hover::before {
+  width: 100%;
+  height: 100%;
+}
+
+.Feature .icon {
+  background-color: #fff;
+  border-radius: 50%;
+  padding: 25px;
+  display: block;
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  left: 50%;
+  top: 0px;
+  translate: -50% -50%;
+}
+@media (max-width: 768px) {
+  .Feature .icon {
+    width: 100px;
+    height: 100px;
+  }
+}
+@media (max-width: 468px) {
+  .Feature .icon {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.Feature:hover {
+  translate: 0px -15px;
+}

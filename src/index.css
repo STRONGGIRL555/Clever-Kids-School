@@ -1,0 +1,88 @@
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+@import "tailwindcss";
+:root {
+  --main-clr: #134d9f;
+  --gray-clr: #363636;
+  --blue-light: #edf5ff;
+  --blue-dense: #b0d1f9;
+  --ylellow-light: #f9efdd;
+  --ylellow-dense: #e5b233;
+}
+
+body {
+  margin: 0;
+  font-family: "Kavivanar", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 15px;
+}
+::-webkit-scrollbar-track {
+  background-color: white;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--ylellow-dense);
+  padding: 2px;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+/* Medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* Large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+
+a,
+a:hover {
+  text-decoration: none !important;
+}
+
+.maintitle {
+  /* margin: auto; */
+  color: var(--main-clr);
+  position: relative;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 30px;
+  text-transform: capitalize;
+}
+
+*::selection {
+  background-color: var(--ylellow-dense);
+  color: #fff;
+}

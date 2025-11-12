@@ -1,0 +1,80 @@
+.events .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300, 1fr));
+  gap: 40px;
+}
+
+.events .container .event img {
+  display: block;
+  transition: 0.6s;
+}
+.events .container .event {
+  overflow: hidden;
+  position: relative;
+}
+.events .container .event:hover img {
+  scale: 1.1;
+  width: 100%;
+}
+
+.events .container .des {
+  z-index: 10;
+  border-top: 7px solid #fff;
+  padding: 20px;
+  box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+  margin-top: -60px;
+  transition: 0.3s;
+  width: 90%;
+  margin: auto;
+  position: relative;
+  top: -50px;
+  background-color: #fff;
+}
+.events .container .event:hover .des {
+  border-top: 7px solid var(--ylellow-dense);
+  background-color: var(--main-clr);
+  color: #fff;
+}
+
+.events .container .event:hover .des h3 {
+  color: var(--ylellow-dense);
+}
+
+.events .container .event .des h3 {
+  text-align: center;
+  font-size: 25px;
+  text-transform: capitalize;
+}
+
+.events .container .event .des p {
+  text-align: center;
+}
+.events .container .event .des p:first-child {
+  color: #777;
+  font-style: italic;
+}
+
+.event .date {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  background-color: var(--main-clr);
+  width: 100px;
+  z-index: 100;
+  text-align: center;
+  padding-bottom: 3px;
+}
+
+.event .date span {
+  display: block;
+  font-size: 32px;
+  color: #fff;
+  padding: 5px 2px;
+  border-bottom: 3px solid #fff;
+}
+
+@media (max-width: 770px) {
+  .events .container .des {
+    padding: 20px 13px;
+  }
+}

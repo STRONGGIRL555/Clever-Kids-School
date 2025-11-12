@@ -1,0 +1,42 @@
+.Welcome .ImgRow1 {
+  padding: 0px 50px;
+  position: absolute;
+  left: 0;
+  top: -20px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+}
+
+.Welcome .ImgRow1 img,
+.Welcome .ImgRow2 img {
+  width: 80px;
+  
+}
+.Welcome .ImgRow2 {
+  padding: 0px 50px;
+  position: absolute;
+  left: 0;
+  bottom: -50px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+}
+@media (max-width: 500px) {
+  .Welcome .ImgRow1 {
+    top: -80px;
+  }
+  .Welcome .ImgRow2 {
+    bottom: -120px;
+  }
+}
+@media (max-width: 770px) {
+  .Welcome .ImgRow1 {
+    top: -80px;
+  }
+  .Welcome .ImgRow2 {
+    bottom: -80px;
+  }
+}

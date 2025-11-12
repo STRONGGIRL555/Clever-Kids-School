@@ -1,0 +1,31 @@
+.Btn {
+  background-color: var(--main-clr);
+  color: #fff;
+  font-size: 20px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  z-index: 100;
+  cursor: pointer;
+}
+.Btn span {
+  flex: 1;
+  text-align: center;
+  color: #fff;
+}
+
+.Btn:hover .arrow {
+  animation-name: move;
+  animation-duration: 0.4s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+@keyframes move {
+  0% {
+    transform: translateX(04px);
+  }
+  100% {
+    transform: translateX(-4px);
+  }
+}

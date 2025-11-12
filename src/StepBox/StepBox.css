@@ -1,0 +1,45 @@
+:root {
+  --main-clr: #134d9f;
+  --gray-clr: #363636;
+  --blue-light: #edf5ff;
+  --blue-dense: #b0d1f9;
+  --ylellow-light: #f9efdd;
+  --ylellow-dense: #e5b233;
+}
+
+.StepBox {
+  border: 2px solid var(--blue-dense);
+  border-radius: 10px;
+  padding: 20px;
+}
+.StepBox .icon {
+  color: var(--ylellow-dense);
+  background-color: var(--ylellow-light);
+  padding: 20px;
+  font-size: 30px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.StepBox p {
+  color: #777;
+}
+.StepBox h2 {
+  color: var(--main-clr);
+}
+@media (max-width: 770px) {
+  .StepBox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .StepBox .top {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .StepBox p {
+    text-align: center;
+  }
+}
