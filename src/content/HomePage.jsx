@@ -1,13 +1,14 @@
 import "./HomePage.css";
 import React, { useState, useEffect } from "react";
+// Components
 import Moving from "../Moving/Moving";
 import Btn from "../Btn/Btn";
+// Icons
 import KeyboardDoubleArrowUpIcon from "@mui/icons-material/KeyboardDoubleArrowUp";
 import IconButton from "@mui/material/IconButton";
 
 function HomePage() {
   const [showUp, setShowUp] = useState(false);
-
   useEffect(() => {
     const handleScroll = () => {
       if (window.scrollY >= 100) {
@@ -16,10 +17,7 @@ function HomePage() {
         setShowUp(false);
       }
     };
-
     window.addEventListener("scroll", handleScroll);
-
-    // تنظيف عند إزالة الكومبوننت
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -27,7 +25,7 @@ function HomePage() {
     <div className="Parent" id="home">
       <Moving />
       <div className="content">
-        <h1 className="mb-1.5">your kids future is starting here</h1>
+        <h1>your kids future is starting here</h1>
         <Btn title="Join Now" w="200px" c="var(--main-clr)" url="#contact" />
       </div>
 

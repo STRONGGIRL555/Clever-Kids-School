@@ -5,27 +5,27 @@ import Techer from "./Techer/Techer";
 const arr = [
   {
     id: Id(),
-    name: "William James",
-    sub: "Marketing & Management",
-    img: "/techers/team_1.jpg",
+    name: "Sara Mahmoud",
+    sub: "Mathematics Teacher",
+    img: "techers/team_1.jpg",
   },
   {
     id: Id(),
-    name: "William James",
-    sub: "Marketing & Management",
-    img: "/techers/team_2.jpg",
+    name: "Ahmed Hassan",
+    sub: "English Language Teacher",
+    img: "techers/team_2.jpg",
   },
   {
     id: Id(),
-    name: "William James",
-    sub: "Marketing & Management",
-    img: "/techers/team_3.jpg",
+    name: "Noha Khaled",
+    sub: "Science & Physics Teacher",
+    img: "techers/team_3.jpg",
   },
   {
     id: Id(),
-    name: "William James",
-    sub: "Marketing & Management",
-    img: "/techers/team_4.jpg",
+    name: "Nour Adel",
+    sub: "Computer Science Teacher",
+    img: "techers/team_4.jpg",
   },
 ];
 

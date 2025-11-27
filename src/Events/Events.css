@@ -1,9 +1,12 @@
-.events .container {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300, 1fr));
+#News .container {
+  display: flex;
   gap: 40px;
 }
-
+@media (max-width: 990px) {
+  #News .container {
+    flex-direction: column;
+  }
+}
 .events .container .event img {
   display: block;
   transition: 0.6s;
@@ -11,6 +14,7 @@
 .events .container .event {
   overflow: hidden;
   position: relative;
+  flex: 1;
 }
 .events .container .event:hover img {
   scale: 1.1;

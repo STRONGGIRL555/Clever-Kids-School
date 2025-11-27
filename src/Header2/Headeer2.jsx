@@ -15,8 +15,11 @@ import ClearIcon from "@mui/icons-material/Clear";
 import { useState } from "react";
 import EditCalendarIcon from "@mui/icons-material/EditCalendar";
 import ResH from "./ResH";
+
+import { useContext } from "react";
+import { OpenContext } from "../Contexts/OpenContext";
 function Header2() {
-  const [Open, SetOpen] = useState(false);
+  const { Open, SetOpen } = useContext(OpenContext);
   return (
     <div className="header2">
       <div
@@ -84,7 +87,7 @@ function Header2() {
           </a>
         </li>
       </ul>
-      <ResH open={Open}></ResH>
+      <ResH></ResH>
     </div>
   );
 }

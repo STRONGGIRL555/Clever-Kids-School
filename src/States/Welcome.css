@@ -11,7 +11,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 40px;
+  gap: 10px;
   position: relative;
 }
 
@@ -23,6 +23,7 @@
 
 .Welcome .head h2 {
   color: var(--main-clr);
+  font-size: 40px;
   font-weight: 700;
   text-transform: capitalize;
 }
@@ -33,11 +34,12 @@
   text-shadow: 2px 1px 2px #00000067;
   font-size: 23px;
 }
-@media (max-width: 500px) {
+@media (max-width: 600px) {
   .Welcome .head h2 {
-    font-size: 26px;
+    font-size: 28px;
   }
   .Welcome .head p {
-    font-size: 17px;
+    font-size: 18px;
+    line-height: 1.9;
   }
 }

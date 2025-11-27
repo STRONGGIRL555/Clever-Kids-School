@@ -1,6 +1,21 @@
 @import "slick-carousel/slick/slick.css";
 @import "slick-carousel/slick/slick-theme.css";
 @import "tailwindcss";
+@font-face {
+  font-family: S1;
+  src: url(/Fonts/Merienda-Regular.ttf);
+}
+@font-face {
+  font-family: S2;
+  src: url(/Fonts/Merienda-Bold.ttf);
+}
+@font-face {
+  font-family: i;
+  src: url(/Fonts/italic/Pacifico-Regular.ttf);
+}
+* {
+  font-family: S2;
+}
 :root {
   --main-clr: #134d9f;
   --gray-clr: #363636;
@@ -12,7 +27,7 @@
 
 body {
   margin: 0;
-  font-family: "Kavivanar", cursive;
+
   font-weight: 400;
   font-style: normal;
 }

@@ -17,29 +17,33 @@
   align-items: center;
 }
 .Parent .content h1 {
+  margin-bottom: 20px;
   color: #fff;
-  font-size: 60px;
   text-transform: capitalize;
   font-weight: 500;
   text-align: center;
   text-shadow: 4px 4px 5px var(--main-clr);
 }
 
-@media (min-width: 990px) {
-  .Parent .content h1 {
-    max-width: 800px;
-  }
-}
 @media (max-width: 600px) {
   .Parent .content h1 {
-    font-size: 36px;
-    max-width: 550px;
+    font-size: 38px;
+    max-width: 400px;
+    /* background-color: red; */
   }
 }
-@media (max-width: 990px) {
+@media (min-width: 599px) and (max-width: 989px) {
   .Parent .content h1 {
     font-size: 47px;
     max-width: 600px;
+    /* background-color: blue; */
+  }
+}
+@media (min-width: 990px) {
+  .Parent .content h1 {
+    font-size: 60px;
+    max-width: 800px;
+    /* background-color: yellow; */
   }
 }
 

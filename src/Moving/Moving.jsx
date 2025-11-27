@@ -6,8 +6,10 @@ export default function Moving() {
       id="x"
       className="carousel slide MainMoving carousel-fade"
       data-ride="carousel"
-      data-interval="1000"
+      data-interval="3000"
       data-pause="hover"
+      // data-effect="zoom"
+
       data-wrap="true"
     >
       {/* inner */}

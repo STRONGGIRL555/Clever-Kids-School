@@ -1,3 +1,4 @@
+// Component
 import Btn from "../Btn/Btn";
 import "./Welcome.css";
 import "./Moving.css";
@@ -16,15 +17,7 @@ function Welcome() {
             paradisematic country
           </p>
         </div>
-        <div className="ImgRow1 ">
-          <img className="one" src="/MovingTop/graduation-cap.png" alt="" />
-          <img className="two" src="/MovingTop/graduation-cap.png" alt="" />
-        </div>
-        <div className="ImgRow2">
-          <img className="three" src="/MovingTop/graduation-cap.png" alt="" />
-          <img className="four" src="/MovingTop/graduation-cap.png" alt="" />
-        </div>
-        <Btn title="Read more" w="200px"></Btn>
+        <Btn title="Read more" w="200px" c="var(--main-clr)"></Btn>
       </div>
     </div>
   );
